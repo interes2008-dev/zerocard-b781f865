@@ -27,6 +27,7 @@ export type Database = {
           slug: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           content: string
