@@ -6,7 +6,7 @@ date: 2026-09-27
 order: 3
 group: card-cost
 sources: card-fees, card-restrictions
-updated: 2026-11-17
+updated: 2026-12-06
 category: card
 keywords: [pionex card visa или mastercard, pionex card комиссия, pionex card лимиты, pionex card кэшбэк]
 cover: visa-vs-mc
@@ -38,6 +38,8 @@ cover: visa-vs-mc
 Если кэшбэк у Mastercard окажется 1%, минус сократится до 37,5 $ в месяц. Всё равно заметно дороже Visa.
 
 Посчитать на своих суммах можно в [калькуляторе на главной](/#calc).
+
+[[order-box]]
 
 ## Лимиты
 

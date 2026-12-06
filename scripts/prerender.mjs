@@ -198,7 +198,7 @@ function postMarkdown(post) {
     `- Updated: ${upd}`,
     `- Publisher: ZeroCard (independent affiliate guide, not Pionex)`,
     "",
-    abs(post.content || ""),
+    abs((post.content || "").replace(/^\[\[order-box\]\]\n+/gm, "")),
     ...(srcs.length ? ["", "## Sources", "", ...srcs.map((x) => `- [${x.title}](${x.url})`)] : []),
     "",
   ].join("\n");

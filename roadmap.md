@@ -27,3 +27,8 @@
 - [x] Align homepage titles, descriptions and H1/H2 headings with previously researched crypto-card searches across seven language versions.
 - [x] Clarify Russian introductory product copy, redirect transparency, localized WebPage data and evergreen card guide links.
 - [x] Verify unique titles/descriptions/canonicals, one H1, localized schema, guide navigation and mobile bounds across seven languages. Changes reach the live site after publication.
+# Trust blocks for ordering
+
+- [x] Add a sourced "what to know before ordering" section to the homepage in seven languages.
+- [x] Add the same box with an order button mid-text in the three most read Russian articles.
+- [ ] Homepage reviews: sourced ratings are shown for now; final form waits on the owner's answer (real customer reviews or the earlier six cards).

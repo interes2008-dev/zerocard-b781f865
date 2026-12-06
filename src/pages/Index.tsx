@@ -12,6 +12,7 @@ import { useHeadMeta } from "@/lib/headMeta";
 
 
 // Pionex UI locale: Russian for /, English for every other language version.
+import { BeforeOrderSection, ReviewsSection } from "@/components/TrustBlocks";
 const signupUrlFor = (lang: string) => `https://www.pionex.com/${lang === "ru" ? "ru" : "en"}/signUp?r=0uHzysLVYQh`;
 function useSignupUrl() {
   const { lang } = useI18n();
@@ -1196,9 +1197,11 @@ const Index = () => {
       <BenefitsCompact />
       <CalculatorSection />
       <HowItWorks />
+      <BeforeOrderSection />
       <PromoAiSection />
       <AudienceCompact />
       <GuidesSection />
+      <ReviewsSection />
       <FAQSection />
       <CTASection />
 

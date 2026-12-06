@@ -5,7 +5,7 @@ description: "Можно ли оформить Pionex Card из России и 
 date: 2026-09-27
 order: 1
 sources: card-restrictions, card-fees, kyc-countries
-updated: 2026-11-17
+updated: 2026-12-06
 category: card
 keywords: [pionex card россия, криптокарта для россиян, pionex card работает ли в россии, оплата зарубежных сервисов криптой]
 cover: russia
@@ -46,6 +46,8 @@ cover: russia
 - снятие наличных в российских банкоматах;
 - продавцы, связанные с Беларусью и другими странами из списка;
 - часть сервисов в принципе без кэшбэка: Pionex называет eToro, TikTok и Wise, полный список есть в приложении.
+
+[[order-box]]
 
 ## Кому карта подходит, а кому нет
 

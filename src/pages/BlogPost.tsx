@@ -10,6 +10,7 @@ import { useHeadMeta } from "@/lib/headMeta";
 import { resolveSources, SOURCES_HEADING, UPDATED_LABEL } from "@/lib/sources";
 import { getStaticPost, STATIC_POSTS } from "@/lib/staticPosts";
 
+import { ArticleOrderBox } from "@/components/TrustBlocks";
 const signupUrl = (lang: string) => `https://www.pionex.com/${lang === "ru" ? "ru" : "en"}/signUp?r=0uHzysLVYQh`;
 
 
@@ -57,7 +58,7 @@ function renderInline(text: string): React.ReactNode {
 }
 
 /* ── Magazine-quality content renderer ── */
-function RenderContent({ content }: { content: string }) {
+function RenderContent({ content, lang, showOrderButton = true }: { content: string; lang: string; showOrderButton?: boolean }) {
   const lines = content.split("\n");
   const elements: React.ReactNode[] = [];
   let tableRows: string[][] = [];
@@ -135,6 +136,14 @@ function RenderContent({ content }: { content: string }) {
       continue;
     }
     if (inTable) flushTable();
+
+    /* Mid-article honest box with the order button */
+    if (line.trim() === "[[order-box]]") {
+      flushList();
+      flushOrdered();
+      elements.push(<ArticleOrderBox key={i} lang={lang} showButton={showOrderButton} />);
+      continue;
+    }
 
     /* H4 - minor sub-heading */
     if (line.startsWith("#### ")) {
@@ -532,7 +541,7 @@ export default function BlogPost() {
         {/* Content - magazine reading column */}
         <div className="blog-content"
         >
-          <RenderContent content={post.content} />
+          <RenderContent content={post.content} lang={postLang} showOrderButton={!isEu} />
         </div>
 
         {sources.length > 0 && (
