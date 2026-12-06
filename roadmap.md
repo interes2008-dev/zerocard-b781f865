@@ -31,4 +31,4 @@
 
 - [x] Add a sourced "what to know before ordering" section to the homepage in seven languages.
 - [x] Add the same box with an order button mid-text in the three most read Russian articles.
-- [ ] Homepage reviews: sourced ratings are shown for now; final form waits on the owner's answer (real customer reviews or the earlier six cards).
+- [x] Homepage reviews: sourced ratings from independent sites, confirmed by the owner.
