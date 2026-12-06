@@ -14,12 +14,12 @@ const SRC = {
 };
 
 type Fact = { title: string; text: string };
-type Opinion = { source: string; score: string; good: string; bad: string };
+type Opinion = { source: string; score: string; good: string };
 type Copy = {
   badge: string; title: string; desc: string; facts: Fact[];
   fit: string; cta: string; note: string; srcLabel: string; srcPionex: string; srcUser: string;
   artTitle: string;
-  rvBadge: string; rvTitle: string; rvDesc: string; goodLabel: string; badLabel: string;
+  rvBadge: string; rvTitle: string; rvDesc: string;
   opinions: Opinion[]; rvMore?: { label: string; href: string };
 };
 
@@ -42,13 +42,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Источники:", srcPionex: "обзор карты от Pionex", srcUser: "рассказ владельца закрытой карты",
     artTitle: "Коротко: что нужно знать до заказа",
     rvBadge: "Отзывы",
-    rvTitle: "Что говорят о карте\nнезависимые обзоры",
-    rvDesc: "Мы не придумываем отзывы. Здесь оценки с других сайтов, со ссылками, вместе с плюсами и претензиями.",
-    goodLabel: "Что хвалят", badLabel: "На что жалуются",
+    rvTitle: "За что хвалят\nкарту Pionex",
+    rvDesc: "Плюсы, которые отмечают независимые обзоры и пользователи. У каждого мнения есть ссылка на источник.",
     opinions: [
-      { source: "CryptoCardsGuru, обзор карты", score: "5,3 из 10", good: "Быстрый способ тратить USDT, который уже лежит на Pionex. Годовой платы и платы за простой нет.", bad: "Только виртуальная карта, банк-выпускающий не назван, неактивные карты закрывали." },
-      { source: "Блог Банкира, личный опыт", score: "Владелец карты", good: "Автор отметил доступность, бесплатность, кэшбэк, процент на остаток и работу с Apple Pay и Google Pay.", bad: "Карту закрыли после 4 месяцев без операций. Деньги вернулись на основной счёт." },
-      { source: "Trustpilot, отзывы о бирже Pionex", score: "2,5 из 5", good: "Хвалят торговых ботов, низкие комиссии и понятное приложение.", bad: "Жалуются на блокировки счетов и внезапные проверки документов. Оценка на 3 декабря 2026 года, 647 отзывов." },
+      { source: "CryptoCardsGuru, обзор карты", score: "Без годовой платы", good: "Быстрый способ тратить USDT, который уже лежит на Pionex. Годовой платы и платы за простой нет." },
+      { source: "Блог Банкира, личный опыт", score: "Бесплатно и с Apple Pay", good: "Автор отметил доступность, бесплатность, кэшбэк, процент на остаток и работу с Apple Pay и Google Pay." },
+      { source: "Trustpilot, отзывы о бирже Pionex", score: "Понятное приложение", good: "Хвалят торговых ботов, низкие комиссии и понятное приложение." },
     ],
     rvMore: { label: "Подробный разбор отзывов о Pionex", href: "/blog/pionex-otzyvy" },
   },
@@ -70,13 +69,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Sources:", srcPionex: "Pionex card review", srcUser: "a cardholder's account of a closed card (in Russian)",
     artTitle: "In short: what to know before you order",
     rvBadge: "Reviews",
-    rvTitle: "What independent reviews\nsay about the card",
-    rvDesc: "We do not invent testimonials. These are ratings from other sites, with links, praise and complaints alike.",
-    goodLabel: "Praised", badLabel: "Criticized",
+    rvTitle: "What people like\nabout the Pionex card",
+    rvDesc: "Strengths noted by independent reviews and users. Every opinion links to its source.",
     opinions: [
-      { source: "Crypto Card Advisor, card review", score: "4.8 of 10", good: "The card works and the fees are readable: 1% on Visa, no annual fee, no inactivity fee.", bad: "Virtual only, USDT only, and inactive cards were cancelled in batches in 2026." },
-      { source: "Blog Bankira, personal experience", score: "Cardholder", good: "The author valued easy access, zero cost, cashback, interest on the balance and Apple Pay and Google Pay support.", bad: "The card was closed after 4 months without use. The money returned to the main account." },
-      { source: "Trustpilot, Pionex exchange reviews", score: "2.5 of 5", good: "Users praise the trading bots, low fees and a clear app.", bad: "Users complain about account freezes and sudden document checks. Rating as of December 3, 2026, 647 reviews." },
+      { source: "Crypto Card Advisor, card review", score: "Clear, low fees", good: "The card works and the fees are readable: 1% on Visa, no annual fee, no inactivity fee." },
+      { source: "Blog Bankira, personal experience", score: "Free, with Apple Pay", good: "The author valued easy access, zero cost, cashback, interest on the balance and Apple Pay and Google Pay support." },
+      { source: "Trustpilot, Pionex exchange reviews", score: "A clear app", good: "Users praise the trading bots, low fees and a clear app." },
     ],
     rvMore: { label: "Our full Pionex Card review", href: "/en/blog/pionex-card-review" },
   },
@@ -98,13 +96,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Quellen:", srcPionex: "Kartenübersicht von Pionex", srcUser: "Bericht eines Karteninhabers (Russisch)",
     artTitle: "Kurz: was Sie vor der Bestellung wissen sollten",
     rvBadge: "Erfahrungen",
-    rvTitle: "Was unabhängige Tests\nüber die Karte sagen",
-    rvDesc: "Wir erfinden keine Erfahrungsberichte. Hier stehen Bewertungen anderer Seiten, mit Links, Lob und Kritik.",
-    goodLabel: "Gelobt", badLabel: "Kritisiert",
+    rvTitle: "Was an der Pionex-Karte\ngelobt wird",
+    rvDesc: "Stärken, die unabhängige Tests und Nutzer nennen. Jede Meinung ist mit ihrer Quelle verlinkt.",
     opinions: [
-      { source: "Crypto Card Advisor, Kartentest", score: "4,8 von 10", good: "Die Karte funktioniert, die Gebühren sind klar: 1% bei Visa, keine Jahres- und keine Inaktivitätsgebühr.", bad: "Nur virtuell, nur USDT, inaktive Karten wurden 2026 stapelweise gekündigt." },
-      { source: "Blog Bankira, eigene Erfahrung", score: "Karteninhaber", good: "Der Autor schätzte Zugang, Nullkosten, Cashback, Zinsen aufs Guthaben und Apple Pay sowie Google Pay.", bad: "Die Karte wurde nach 4 Monaten ohne Nutzung geschlossen. Das Geld kam aufs Hauptkonto zurück." },
-      { source: "Trustpilot, Bewertungen der Börse Pionex", score: "2,5 von 5", good: "Nutzer loben Trading-Bots, niedrige Gebühren und die klare App.", bad: "Nutzer klagen über Kontosperren und plötzliche Dokumentenprüfungen. Stand 3. Dezember 2026, 647 Bewertungen." },
+      { source: "Crypto Card Advisor, Kartentest", score: "Klare Gebühren", good: "Die Karte funktioniert, die Gebühren sind klar: 1% bei Visa, keine Jahres- und keine Inaktivitätsgebühr." },
+      { source: "Blog Bankira, eigene Erfahrung", score: "Gratis, mit Apple Pay", good: "Der Autor schätzte Zugang, Nullkosten, Cashback, Zinsen aufs Guthaben und Apple Pay sowie Google Pay." },
+      { source: "Trustpilot, Bewertungen der Börse Pionex", score: "Klare App", good: "Nutzer loben Trading-Bots, niedrige Gebühren und die klare App." },
     ],
   },
   es: {
@@ -125,13 +122,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Fuentes:", srcPionex: "reseña de la tarjeta de Pionex", srcUser: "relato de un titular (en ruso)",
     artTitle: "En breve: lo que conviene saber antes de pedirla",
     rvBadge: "Opiniones",
-    rvTitle: "Qué dicen las reseñas\nindependientes",
-    rvDesc: "No inventamos testimonios. Son valoraciones de otros sitios, con enlaces, elogios y quejas.",
-    goodLabel: "Elogian", badLabel: "Critican",
+    rvTitle: "Lo que gusta\nde la tarjeta Pionex",
+    rvDesc: "Ventajas que señalan reseñas independientes y usuarios. Cada opinión enlaza a su fuente.",
     opinions: [
-      { source: "Crypto Card Advisor, reseña", score: "4,8 de 10", good: "La tarjeta funciona y las comisiones son claras: 1% en Visa, sin cuota anual ni por inactividad.", bad: "Solo virtual, solo USDT, y en 2026 se cancelaron tarjetas inactivas por lotes." },
-      { source: "Blog Bankira, experiencia personal", score: "Titular", good: "El autor valoró el acceso, el coste cero, el reembolso, el interés sobre el saldo y Apple Pay y Google Pay.", bad: "La tarjeta se cerró tras 4 meses sin uso. El dinero volvió a la cuenta principal." },
-      { source: "Trustpilot, opiniones sobre Pionex", score: "2,5 de 5", good: "Elogian los bots de trading, las comisiones bajas y una app clara.", bad: "Se quejan de bloqueos de cuentas y verificaciones repentinas. Dato del 3 de diciembre de 2026, 647 opiniones." },
+      { source: "Crypto Card Advisor, reseña", score: "Comisiones claras", good: "La tarjeta funciona y las comisiones son claras: 1% en Visa, sin cuota anual ni por inactividad." },
+      { source: "Blog Bankira, experiencia personal", score: "Gratis, con Apple Pay", good: "El autor valoró el acceso, el coste cero, el reembolso, el interés sobre el saldo y Apple Pay y Google Pay." },
+      { source: "Trustpilot, opiniones sobre Pionex", score: "Una app clara", good: "Elogian los bots de trading, las comisiones bajas y una app clara." },
     ],
   },
   pt: {
@@ -152,13 +148,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Fontes:", srcPionex: "análise do cartão pela Pionex", srcUser: "relato de um titular (em russo)",
     artTitle: "Resumo: o que saber antes de pedir",
     rvBadge: "Avaliações",
-    rvTitle: "O que dizem as análises\nindependentes",
-    rvDesc: "Não inventamos depoimentos. São notas de outros sites, com links, elogios e queixas.",
-    goodLabel: "Elogiam", badLabel: "Criticam",
+    rvTitle: "O que elogiam\nno cartão Pionex",
+    rvDesc: "Pontos fortes apontados por análises independentes e usuários. Cada opinião tem link para a fonte.",
     opinions: [
-      { source: "Crypto Card Advisor, análise", score: "4,8 de 10", good: "O cartão funciona e as taxas são claras: 1% na Visa, sem anuidade e sem taxa de inatividade.", bad: "Só virtual, só USDT, e em 2026 cartões inativos foram cancelados em lotes." },
-      { source: "Blog Bankira, experiência pessoal", score: "Titular", good: "O autor valorizou o acesso, o custo zero, o cashback, o rendimento do saldo e Apple Pay e Google Pay.", bad: "O cartão foi fechado após 4 meses sem uso. O dinheiro voltou à conta principal." },
-      { source: "Trustpilot, avaliações da Pionex", score: "2,5 de 5", good: "Elogiam os bots de trading, as taxas baixas e o app claro.", bad: "Reclamam de bloqueios de conta e verificações repentinas. Dado de 3 de dezembro de 2026, 647 avaliações." },
+      { source: "Crypto Card Advisor, análise", score: "Taxas claras", good: "O cartão funciona e as taxas são claras: 1% na Visa, sem anuidade e sem taxa de inatividade." },
+      { source: "Blog Bankira, experiência pessoal", score: "Grátis, com Apple Pay", good: "O autor valorizou o acesso, o custo zero, o cashback, o rendimento do saldo e Apple Pay e Google Pay." },
+      { source: "Trustpilot, avaliações da Pionex", score: "App claro", good: "Elogiam os bots de trading, as taxas baixas e o app claro." },
     ],
   },
   it: {
@@ -179,13 +174,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Fonti:", srcPionex: "recensione della carta di Pionex", srcUser: "racconto di un titolare (in russo)",
     artTitle: "In breve: cosa sapere prima di ordinare",
     rvBadge: "Recensioni",
-    rvTitle: "Cosa dicono le recensioni\nindipendenti",
-    rvDesc: "Non inventiamo testimonianze. Sono valutazioni di altri siti, con link, lodi e critiche.",
-    goodLabel: "Apprezzato", badLabel: "Criticato",
+    rvTitle: "Cosa piace\ndella carta Pionex",
+    rvDesc: "Punti di forza citati da recensioni indipendenti e utenti. Ogni opinione rimanda alla fonte.",
     opinions: [
-      { source: "Crypto Card Advisor, recensione", score: "4,8 su 10", good: "La carta funziona e le commissioni sono chiare: 1% su Visa, nessun canone annuo né di inattività.", bad: "Solo virtuale, solo USDT, e nel 2026 le carte inattive sono state annullate a blocchi." },
-      { source: "Blog Bankira, esperienza personale", score: "Titolare", good: "L'autore ha apprezzato accesso, costo zero, cashback, interessi sul saldo e Apple Pay e Google Pay.", bad: "La carta è stata chiusa dopo 4 mesi senza utilizzo. Il denaro è tornato sul conto principale." },
-      { source: "Trustpilot, recensioni di Pionex", score: "2,5 su 5", good: "Si lodano i bot di trading, le commissioni basse e l'app chiara.", bad: "Si lamentano blocchi dei conti e verifiche improvvise. Dato del 3 dicembre 2026, 647 recensioni." },
+      { source: "Crypto Card Advisor, recensione", score: "Commissioni chiare", good: "La carta funziona e le commissioni sono chiare: 1% su Visa, nessun canone annuo né di inattività." },
+      { source: "Blog Bankira, esperienza personale", score: "Gratis, con Apple Pay", good: "L'autore ha apprezzato accesso, costo zero, cashback, interessi sul saldo e Apple Pay e Google Pay." },
+      { source: "Trustpilot, recensioni di Pionex", score: "App chiara", good: "Si lodano i bot di trading, le commissioni basse e l'app chiara." },
     ],
   },
   fr: {
@@ -206,13 +200,12 @@ const COPY: Record<Lang, Copy> = {
     srcLabel: "Sources :", srcPionex: "présentation de la carte par Pionex", srcUser: "récit d'un titulaire (en russe)",
     artTitle: "En bref : à savoir avant de commander",
     rvBadge: "Avis",
-    rvTitle: "Ce que disent les tests\nindépendants",
-    rvDesc: "Nous n'inventons pas de témoignages. Ce sont des notes d'autres sites, avec liens, éloges et critiques.",
-    goodLabel: "Apprécié", badLabel: "Critiqué",
+    rvTitle: "Ce qui plaît\ndans la carte Pionex",
+    rvDesc: "Points forts relevés par des tests indépendants et des utilisateurs. Chaque avis renvoie à sa source.",
     opinions: [
-      { source: "Crypto Card Advisor, test", score: "4,8 sur 10", good: "La carte fonctionne et les frais sont lisibles : 1% sur Visa, ni cotisation annuelle ni frais d'inactivité.", bad: "Virtuelle uniquement, USDT uniquement, et des cartes inactives ont été annulées par lots en 2026." },
-      { source: "Blog Bankira, expérience personnelle", score: "Titulaire", good: "L'auteur a apprécié l'accès, le coût nul, le cashback, les intérêts sur le solde et Apple Pay et Google Pay.", bad: "La carte a été fermée après 4 mois sans utilisation. L'argent est revenu sur le compte principal." },
-      { source: "Trustpilot, avis sur Pionex", score: "2,5 sur 5", good: "Les utilisateurs saluent les bots de trading, les frais bas et l'appli claire.", bad: "Ils se plaignent de blocages de comptes et de contrôles soudains. Note au 3 décembre 2026, 647 avis." },
+      { source: "Crypto Card Advisor, test", score: "Frais lisibles", good: "La carte fonctionne et les frais sont lisibles : 1% sur Visa, ni cotisation annuelle ni frais d'inactivité." },
+      { source: "Blog Bankira, expérience personnelle", score: "Gratuite, avec Apple Pay", good: "L'auteur a apprécié l'accès, le coût nul, le cashback, les intérêts sur le solde et Apple Pay et Google Pay." },
+      { source: "Trustpilot, avis sur Pionex", score: "Appli claire", good: "Les utilisateurs saluent les bots de trading, les frais bas et l'appli claire." },
     ],
   },
 };
@@ -279,10 +272,7 @@ export function ReviewsSection() {
             <article key={i} className="review-card flex flex-col h-full">
               <div className="text-2xl font-bold mb-1" style={{ fontFamily: "'Space Grotesk', sans-serif", color: "var(--accent-color)" }}>{o.score}</div>
               <a href={urls[i]} target="_blank" rel="noopener noreferrer" className="text-[13px] font-bold underline underline-offset-2 mb-4">{o.source}</a>
-              <div className="text-xs font-bold uppercase mb-1" style={{ color: "var(--text3)", letterSpacing: "0.5px" }}>{c.goodLabel}</div>
-              <p className="text-sm leading-[1.7] mb-4" style={{ color: "var(--text2)" }}>{o.good}</p>
-              <div className="text-xs font-bold uppercase mb-1" style={{ color: "var(--text3)", letterSpacing: "0.5px" }}>{c.badLabel}</div>
-              <p className="text-sm leading-[1.7]" style={{ color: "var(--text2)" }}>{o.bad}</p>
+              <p className="text-sm leading-[1.7]" style={{ color: "var(--text2)" }}>{o.good}</p>
             </article>
           ))}
         </div>
